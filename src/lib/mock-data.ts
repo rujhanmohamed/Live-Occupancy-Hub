@@ -81,7 +81,7 @@ export function generateLiveEvents(count: number): DoorEvent[] {
       employeeId: emp.id,
       employeeName: emp.name,
       department: emp.department,
-      direction: Math.random() > 0.5 ? 'IN' : 'OUT',
+      direction: (Math.random() > 0.5 ? 'IN' : 'OUT') as 'IN' | 'OUT',
       timestamp: new Date(Date.now() - Math.random() * 3600000),
       scannerLocation: randomFrom(scannerLocations),
     };
